@@ -209,6 +209,7 @@
 | [0049-group-anagrams](https://github.com/varshitajogur/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/varshitajogur/Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/varshitajogur/Leetcode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/varshitajogur/Leetcode/tree/master/0056-merge-intervals) |
 | [0068-text-justification](https://github.com/varshitajogur/Leetcode/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/varshitajogur/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/varshitajogur/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -305,6 +306,7 @@
 | ------- |
 | [0015-3sum](https://github.com/varshitajogur/Leetcode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/varshitajogur/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/varshitajogur/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/varshitajogur/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/varshitajogur/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/varshitajogur/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -486,4 +488,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/varshitajogur/Leetcode/tree/master/0202-happy-number) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/varshitajogur/Leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
