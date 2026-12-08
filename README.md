@@ -55,6 +55,7 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/varshitajogur/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/varshitajogur/Leetcode/tree/master/0224-basic-calculator) |
 ## Two Pointers
 |  |
 | ------- |
@@ -82,6 +83,7 @@
 | [0042-trapping-rain-water](https://github.com/varshitajogur/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/varshitajogur/Leetcode/tree/master/0071-simplify-path) |
 | [0155-min-stack](https://github.com/varshitajogur/Leetcode/tree/master/0155-min-stack) |
+| [0224-basic-calculator](https://github.com/varshitajogur/Leetcode/tree/master/0224-basic-calculator) |
 | [0739-daily-temperatures](https://github.com/varshitajogur/Leetcode/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/varshitajogur/Leetcode/tree/master/0901-online-stock-span) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/varshitajogur/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -273,6 +275,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/varshitajogur/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/varshitajogur/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/varshitajogur/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [0224-basic-calculator](https://github.com/varshitajogur/Leetcode/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/varshitajogur/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/varshitajogur/Leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/varshitajogur/Leetcode/tree/master/0383-ransom-note) |
@@ -409,6 +412,7 @@
 | [0062-unique-paths](https://github.com/varshitajogur/Leetcode/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/varshitajogur/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/varshitajogur/Leetcode/tree/master/0202-happy-number) |
+| [0224-basic-calculator](https://github.com/varshitajogur/Leetcode/tree/master/0224-basic-calculator) |
 | [0380-insert-delete-getrandom-o1](https://github.com/varshitajogur/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [1137-n-th-tribonacci-number](https://github.com/varshitajogur/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
