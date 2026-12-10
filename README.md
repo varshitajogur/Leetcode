@@ -50,6 +50,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/varshitajogur/Leetcode/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/varshitajogur/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/varshitajogur/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/varshitajogur/Leetcode/tree/master/0206-reverse-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/varshitajogur/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -57,6 +58,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/varshitajogur/Leetcode/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/varshitajogur/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/varshitajogur/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/varshitajogur/Leetcode/tree/master/0224-basic-calculator) |
 ## Two Pointers
