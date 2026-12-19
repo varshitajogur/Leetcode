@@ -1,3 +1,4 @@
+
 from collections import deque
 
 class Solution:
@@ -14,7 +15,7 @@ class Solution:
             for i in range(level_size):
                 node = queue.popleft()
 
-                # Last node of this level
+                # Last node of each level
                 if i == level_size - 1:
                     result.append(node.val)
 
