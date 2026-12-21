@@ -1,63 +1,48 @@
+
 class Solution:
     def calcEquation(self, equations, values, queries):
 
-        # Build graph
         graph = {}
 
-        for i in range(len(equations)):
-            a = equations[i][0]
-            b = equations[i][1]
-            value = values[i]
+        # Build the weighted graph
+        for (a, b), value in zip(equations, values):
 
             if a not in graph:
-                graph[a] = {}
+                graph[a] = []
 
             if b not in graph:
-                graph[b] = {}
+                graph[b] = []
 
-            graph[a][b] = value
-            graph[b][a] = 1 / value
+            graph[a].append((b, value))
+            graph[b].append((a, 1 / value))
 
-        # DFS
-        def dfs(current, target, product, visited):
+        # DFS function
+        def dfs(start, end, visited):
 
-            if current == target:
-                return product
+            if start not in graph or end not in graph:
+                return -1.0
 
-            visited.add(current)
+            if start == end:
+                return 1.0
 
-            for neighbor in graph[current]:
+            visited.add(start)
+
+            for neighbor, weight in graph[start]:
 
                 if neighbor not in visited:
 
-                    result = dfs(
-                        neighbor,
-                        target,
-                        product * graph[current][neighbor],
-                        visited
-                    )
+                    result = dfs(neighbor, end, visited)
 
                     if result != -1.0:
-                        return result
+                        return weight * result
 
             return -1.0
 
-        # Answer queries
-        answer = []
+        # Process queries
+        answers = []
 
-        for numerator, denominator in queries:
+        for a, b in queries:
+            result = dfs(a, b, set())
+            answers.append(result)
 
-            # Variable doesn't exist
-            if numerator not in graph or denominator not in graph:
-                answer.append(-1.0)
-
-            # Same variable
-            elif numerator == denominator:
-                answer.append(1.0)
-
-            else:
-                answer.append(
-                    dfs(numerator, denominator, 1.0, set())
-                )
-
-        return answer
+        return answers
