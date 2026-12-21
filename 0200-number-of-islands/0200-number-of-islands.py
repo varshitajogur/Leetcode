@@ -1,0 +1,33 @@
+
+class Solution:
+    def numIslands(self, grid):
+        if not grid:
+            return 0
+
+        rows = len(grid)
+        cols = len(grid[0])
+        count = 0
+
+        def dfs(r, c):
+            # Check boundaries and water
+            if (r < 0 or r >= rows or
+                c < 0 or c >= cols or
+                grid[r][c] == "0"):
+                return
+
+            # Mark as visited
+            grid[r][c] = "0"
+
+            # Explore all four directions
+            dfs(r + 1, c)  # Down
+            dfs(r - 1, c)  # Up
+            dfs(r, c + 1)  # Right
+            dfs(r, c - 1)  # Left
+
+        for r in range(rows):
+            for c in range(cols):
+                if grid[r][c] == "1":
+                    count += 1
+                    dfs(r, c)
+
+        return count
