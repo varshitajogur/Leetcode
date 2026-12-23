@@ -2,37 +2,38 @@
 class Trie:
 
     def __init__(self):
-        self.root = {}
+        self.children = {}
+        self.is_end = False
 
     def insert(self, word):
-        node = self.root
+        node = self
 
         for char in word:
-            if char not in node:
-                node[char] = {}
+            if char not in node.children:
+                node.children[char] = Trie()
 
-            node = node[char]
+            node = node.children[char]
 
-        node["#"] = True
+        node.is_end = True
 
     def search(self, word):
-        node = self.root
+        node = self
 
         for char in word:
-            if char not in node:
+            if char not in node.children:
                 return False
 
-            node = node[char]
+            node = node.children[char]
 
-        return "#" in node
+        return node.is_end
 
     def startsWith(self, prefix):
-        node = self.root
+        node = self
 
         for char in prefix:
-            if char not in node:
+            if char not in node.children:
                 return False
 
-            node = node[char]
+            node = node.children[char]
 
         return True
