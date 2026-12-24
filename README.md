@@ -533,6 +533,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/varshitajogur/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0077-combinations](https://github.com/varshitajogur/Leetcode/tree/master/0077-combinations) |
 | [0212-word-search-ii](https://github.com/varshitajogur/Leetcode/tree/master/0212-word-search-ii) |
 | [0216-combination-sum-iii](https://github.com/varshitajogur/Leetcode/tree/master/0216-combination-sum-iii) |
 ## Math
