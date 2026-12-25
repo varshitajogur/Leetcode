@@ -537,6 +537,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/varshitajogur/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/varshitajogur/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/varshitajogur/Leetcode/tree/master/0046-permutations) |
+| [0052-n-queens-ii](https://github.com/varshitajogur/Leetcode/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/varshitajogur/Leetcode/tree/master/0077-combinations) |
 | [0212-word-search-ii](https://github.com/varshitajogur/Leetcode/tree/master/0212-word-search-ii) |
 | [0216-combination-sum-iii](https://github.com/varshitajogur/Leetcode/tree/master/0216-combination-sum-iii) |
@@ -672,4 +673,8 @@
 | ------- |
 | [0127-word-ladder](https://github.com/varshitajogur/Leetcode/tree/master/0127-word-ladder) |
 | [0433-minimum-genetic-mutation](https://github.com/varshitajogur/Leetcode/tree/master/0433-minimum-genetic-mutation) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/varshitajogur/Leetcode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
