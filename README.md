@@ -259,6 +259,7 @@
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/varshitajogur/Leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/varshitajogur/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/varshitajogur/Leetcode/tree/master/0790-domino-and-tromino-tiling) |
+| [0918-maximum-sum-circular-subarray](https://github.com/varshitajogur/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1137-n-th-tribonacci-number](https://github.com/varshitajogur/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/varshitajogur/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/varshitajogur/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -373,6 +374,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/varshitajogur/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0875-koko-eating-bananas](https://github.com/varshitajogur/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0909-snakes-and-ladders](https://github.com/varshitajogur/Leetcode/tree/master/0909-snakes-and-ladders) |
+| [0918-maximum-sum-circular-subarray](https://github.com/varshitajogur/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0994-rotting-oranges](https://github.com/varshitajogur/Leetcode/tree/master/0994-rotting-oranges) |
 | [1268-search-suggestions-system](https://github.com/varshitajogur/Leetcode/tree/master/1268-search-suggestions-system) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/varshitajogur/Leetcode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -455,6 +457,7 @@
 | [0169-majority-element](https://github.com/varshitajogur/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/varshitajogur/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0427-construct-quad-tree](https://github.com/varshitajogur/Leetcode/tree/master/0427-construct-quad-tree) |
+| [0918-maximum-sum-circular-subarray](https://github.com/varshitajogur/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Sorting
 |  |
 | ------- |
@@ -714,4 +717,12 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/varshitajogur/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/varshitajogur/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/varshitajogur/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
