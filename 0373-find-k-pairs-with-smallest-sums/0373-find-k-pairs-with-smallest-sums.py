@@ -1,0 +1,26 @@
+import heapq
+
+class Solution:
+    def kSmallestPairs(self, nums1, nums2, k):
+
+        min_heap = []
+        result = []
+
+        # Add the first k possible pairs
+        for i in range(min(k, len(nums1))):
+            heapq.heappush(min_heap, (nums1[i] + nums2[0], i, 0))
+
+        while min_heap and len(result) < k:
+
+            total, i, j = heapq.heappop(min_heap)
+
+            result.append([nums1[i], nums2[j]])
+
+            # Move to the next element in nums2
+            if j + 1 < len(nums2):
+                heapq.heappush(
+                    min_heap,
+                    (nums1[i] + nums2[j + 1], i, j + 1)
+                )
+
+        return result
