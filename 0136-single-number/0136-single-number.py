@@ -3,6 +3,6 @@ class Solution:
         result = 0
 
         for num in nums:
-            result ^= num
+            result = result ^ num
 
         return result
