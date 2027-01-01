@@ -344,6 +344,7 @@
 | [0055-jump-game](https://github.com/varshitajogur/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/varshitajogur/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/varshitajogur/Leetcode/tree/master/0057-insert-interval) |
+| [0066-plus-one](https://github.com/varshitajogur/Leetcode/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/varshitajogur/Leetcode/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/varshitajogur/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/varshitajogur/Leetcode/tree/master/0074-search-a-2d-matrix) |
@@ -609,6 +610,7 @@
 | [0013-roman-to-integer](https://github.com/varshitajogur/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/varshitajogur/Leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/varshitajogur/Leetcode/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/varshitajogur/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/varshitajogur/Leetcode/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/varshitajogur/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/varshitajogur/Leetcode/tree/master/0189-rotate-array) |
